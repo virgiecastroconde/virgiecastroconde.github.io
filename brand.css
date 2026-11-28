@@ -154,7 +154,7 @@ section{padding-block:var(--section)}
 .values{max-width:46ch;font-size:var(--lead);line-height:1.45;margin:clamp(1.8rem,1.2rem + 1.4vw,2.6rem) 0 0}
 
 /* ---------- 3. work ---------- */
-.work{background:var(--white)}
+.work{background:var(--ivory)}
 .entries{list-style:none;margin:0;padding:0}
 .entries > li{
   padding-block:clamp(1.7rem,1.2rem + 1.5vw,2.7rem);
@@ -211,7 +211,7 @@ section{padding-block:var(--section)}
 .reading .entry-note{margin-top:.6rem;max-width:52ch}
 
 /* ---------- 4. impact ---------- */
-.impact{background:var(--ivory)}
+.impact{background:var(--white)}
 .stats{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));
